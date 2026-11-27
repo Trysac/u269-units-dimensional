@@ -4,8 +4,10 @@ Exact dimensional analysis for unit conversion. The library parses quantities su
 
 ## Installation
 
+Not published to PyPI yet. Install it from GitHub:
+
 ```bash
-pip install trysac-units-dimensional
+pip install "git+https://github.com/Trysac/u269-units-dimensional"
 ```
 
 ## Usage
