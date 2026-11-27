@@ -23,7 +23,7 @@ Parse quantities such as `9.81 m/s^2` and convert them between units with exact 
 
 ## Timeline
 
-The specification does not record a timeline for this utility.
+No dated milestones are recorded yet.
 
 ## Effort metrics
 
